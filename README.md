@@ -1,4 +1,4 @@
-# umbrella
+# amiga
 
 umbrella
 ================
